@@ -14,8 +14,8 @@ print(
 |__/  |__/ \______/    |__/   \______/ 
    (ADD)    (USER)     (TO)   (SYSTEM)
 
-GITHUB: https://github.com/Amirprx3    
-MADE BY: Amirprx3
+GITHUB: https://github.com/S1L3NT3XPL01T    
+MADE BY: S1L3NT3XPL01T
     '''
 )
 
@@ -45,4 +45,4 @@ if __name__ == "__main__":
     pwd = input("Enter the password: ")
     add_user(user, pwd)
 
-# Made by: Amirprx3
+# Made by: S1L3NT3XPL01T
